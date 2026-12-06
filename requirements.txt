@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+tweepy
+praw
+requests
+joblib
+scikit-learn
+pandas
+nltk
+transformers
+torch
+python-dotenv
+google_trans_new
+wordcloud
+matplotlib
+seaborn

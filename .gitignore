@@ -1,0 +1,44 @@
+# Dependencies, environments, and generated output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+build/
+dist/
+coverage/
+**/.ipynb_checkpoints/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+
+# Data, generated plots, and model artifacts
+data/
+datasets/
+artifacts/
+Models/
+model/
+static/plots/
+
+# This extraction intentionally has no Docker deployment definition
+Dockerfile
